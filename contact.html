@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link href="./Images/logo.png" rel="icon" type="image/x-icon" />
+    <title>Yummy</title>
+  </head>
+  <body>
+    <div
+      id="loading-screen"
+      class="d-flex justify-content-center align-items-center vh-100"
+    >
+      <span class="loader"></span>
+    </div>
+    <nav>
+      <div class="sidebar-container position-fixed top-0 start-0 vh-100 d-flex">
+        <div
+          class="nav-tab bg-black text-white d-flex flex-column justify-content-between overflow-hidden"
+        >
+          <ul>
+            <li>
+              <a href="search.html" class="text-decoration-none text-white"
+                >Search</a
+              >
+            </li>
+            <li>
+              <a href="categories.html" class="text-decoration-none text-white"
+                >Categories</a
+              >
+            </li>
+            <li>
+              <a href="area.html" class="text-decoration-none text-white"
+                >Area</a
+              >
+            </li>
+            <li>
+              <a href="ingredients.html" class="text-decoration-none text-white"
+                >Ingredients</a
+              >
+            </li>
+            <li>
+              <a href="contact.html" class="text-decoration-none text-white"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+
+          <div class="nav-footer">
+            <div class="social">
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <p>
+              Copyright © 2019 All Rights <br />
+              Reserved.
+            </p>
+          </div>
+        </div>
+        <div
+          class="nav-header bg-white d-flex flex-column justify-content-between align-items-center p-3"
+        >
+          <a href="index.html"
+            ><img src="./Images/logo.png" class="logo" alt="logo"
+          /></a>
+          <i class="fa-solid fa-bars" id="bar-icon"></i>
+          <i class="fa-solid fa-x d-none" id="close-icon"></i>
+
+          <div class="bottom-icons">
+            <i class="fa-solid fa-globe"></i>
+            <i class="fa-solid fa-share-nodes"></i>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="d-flex justify-content-center align-items-center min-vh-100">
+      <div class="container py-5">
+        <form>
+          <div class="row g-4 justify-content-center">
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control custom-input"
+                placeholder="Enter Your Name"
+                id="name"
+              />
+              <div class="input-alerts d-none alert alert-danger alertName">
+                <p>Special characters and numbers not allowed</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                type="email"
+                class="form-control custom-input"
+                placeholder="Enter Your Email"
+                id="email"
+              />
+              <div class="input-alerts d-none alert alert-danger alertEmail">
+                <p>Email not valid *exemple@yyy.zzz</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control custom-input"
+                placeholder="Enter Your Phone"
+                id="phone"
+              />
+              <div class="input-alerts d-none alert alert-danger alertPhone">
+                <p>Phone number not valid</p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control custom-input"
+                placeholder="Enter Your Age"
+                id="age"
+              />
+              <div class="input-alerts d-none alert alert-danger alertAge">
+                <p>Age not valid</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control custom-input"
+                placeholder="Enter Your Password"
+                id="password"
+              />
+              <div class="input-alerts d-none alert alert-danger alertPassword">
+                <p>
+                  Enter valid password *Minimum eight characters, at least one
+                  letter and one number:*
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control custom-input"
+                placeholder="Repassword"
+                id="repassword"
+              />
+              <div
+                class="input-alerts d-none alert alert-danger alertRRepassword"
+              >
+                <p>Enter valid password</p>
+              </div>
+            </div>
+            <div class="col-12 text-center mt-3">
+              <button
+                id="submitBtn"
+                type="submit"
+                class="btn btn-outline-danger px-5 disabled"
+              >
+                Submit
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
